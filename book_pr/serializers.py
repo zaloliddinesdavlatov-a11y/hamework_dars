@@ -1,6 +1,7 @@
 from rest_framework import serializers
-from  .models import Book
-class BookSerializer(serializers.ModelSerializer):
+from .models import Contact
+
+class ContactSerializer(serializers.ModelSerializer):
     class Meta:
-        madel = Book
+        model = Contact
         fields = '__all__'
